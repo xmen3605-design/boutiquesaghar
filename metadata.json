@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Women Boutique",
+  "description": "A luxury Persian women's boutique store mockup with mega menu, countdown offers, interactive customer wallet, AI-powered ticketing support, and sales reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

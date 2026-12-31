@@ -1,0 +1,120 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1240px",
+      "wideSize": "1440px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "ink",
+          "color": "#141312",
+          "name": "ذغالی اصلی (Ink)"
+        },
+        {
+          "slug": "stone-dark",
+          "color": "#2c2926",
+          "name": "سنگ تیره (Stone Dark)"
+        },
+        {
+          "slug": "stone-muted",
+          "color": "#5c5751",
+          "name": "خاکستری گرم (Stone Muted)"
+        },
+        {
+          "slug": "room-bg",
+          "color": "#e9e4dc",
+          "name": "کرم روشن (Backdrop)"
+        },
+        {
+          "slug": "glass-surface",
+          "color": "rgba(252, 250, 247, 0.78)",
+          "name": "سطح شیشه‌ای (Glass Surface)"
+        },
+        {
+          "slug": "rose-accent",
+          "color": "#be123c",
+          "name": "قرمز تخفیف (Sale Accent)"
+        },
+        {
+          "slug": "pure-white",
+          "color": "#ffffff",
+          "name": "سفید خالص (White)"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"IRANSans\", \"Yekan\", system-ui, -apple-system, sans-serif",
+          "name": "IRANSans",
+          "slug": "iransans"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "xs", "size": "0.75rem", "name": "بسیار کوچک" },
+        { "slug": "sm", "size": "0.875rem", "name": "کوچک" },
+        { "slug": "base", "size": "1rem", "name": "معمولی" },
+        { "slug": "lg", "size": "1.125rem", "name": "بزرگ" },
+        { "slug": "xl", "size": "1.5rem", "name": "عنوان بخش" },
+        { "slug": "2xl", "size": "2rem", "name": "عنوان اصلی" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw", "vh"]
+    },
+    "border": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#e9e4dc",
+      "text": "#1c1b19"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--iransans)",
+      "fontSize": "var(--wp--preset--font-size--base)",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "button": {
+        "color": {
+          "background": "#141312",
+          "text": "#ffffff"
+        },
+        "border": {
+          "radius": "14px"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--iransans)",
+          "fontWeight": "700"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#1f1e1c"
+        },
+        ":hover": {
+          "color": {
+            "text": "#be123c"
+          }
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--iransans)",
+          "fontWeight": "800"
+        }
+      }
+    }
+  }
+}
